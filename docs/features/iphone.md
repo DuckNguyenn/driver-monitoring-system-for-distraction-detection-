@@ -36,4 +36,4 @@ npm.cmd exec --workspace=@driver-monitor/mobile -- expo-doctor
 
 Test iPhone thật cần quan sát quyền local network/VPN, mất mạng, khóa/mở app và reconnect.
 Expo export/typecheck không chứng minh app đã cài hoặc notification đã đến màn hình khóa.
-Runbook: [DASHBOARD](../../DASHBOARD.md), [remote-access](remote-access.md).
+Runbook: [DASHBOARD](../guides/DASHBOARD.md), [remote-access](remote-access.md).

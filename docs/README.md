@@ -9,6 +9,8 @@ Tên đề tài: **HỆ THỐNG GIÁM SÁT VÀ PHÁT HIỆN SỰ MẤT TẬP TRU
 3. [Thuật ngữ](../CONTEXT.md): dùng khi thay đổi ý nghĩa observation, blink, yawn hoặc trạng thái.
 4. [Quy trình context/LOC](engineering/WORKFLOW.md): cách giữ task nhỏ và bàn giao.
 
+[Cấu trúc thư mục DA2](REPOSITORY_STRUCTURE.md) · [Hướng dẫn vận hành và huấn luyện](guides/)
+
 ## Quy ước đọc và cập nhật
 
 - `features/`: hợp đồng hành vi, ranh giới thay đổi, bằng chứng và kiểm tra cho từng feature.

@@ -1,9 +1,15 @@
 # Firmware còi ESP32 bằng ESP-IDF
 
 Project ESP-IDF cho ESP32-WROOM-32, nhận quyết định từ PC/Radxa qua UART0.
-AI không chạy trên ESP32. Bản `.ino` ở `esp32_buzzer/` được giữ làm tham khảo.
+AI không chạy trên ESP32. Bản Arduino (`esp32_buzzer.ino`) được giữ để đối chiếu.
 
 ## Đối chiếu schematic
+
+Bản dùng board USB 38 chân hiện tại nằm trong [project DevKitC V4](kicad/devkitc_v4/README.md).
+GPIO25 là chân header số 9, qua R1 820 Ω tới base BC547. Không có điện trở 10 kΩ.
+Project có symbol/footprint cục bộ, schematic đã kiểm tra ERC và PCB 42 × 55 mm đi dây trên B.Cu.
+
+### Bản module tham khảo ngày 25/10/2026
 
 Đã đối chiếu với netlist của `ESP32_WROOM32_NATIVE.kicad_sch`, bản tham khảo
 Chương 4 ngày 25/10/2026. Đây không phải xác nhận mạch đã lắp hoặc đã đo.

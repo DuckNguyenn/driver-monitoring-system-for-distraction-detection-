@@ -1,0 +1,19 @@
+{
+  "board_mm": [
+    42,
+    55
+  ],
+  "area_reduction_percent": 56.25,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "drc_violations": 0,
+  "unconnected_items": 0,
+  "schematic_parity_issues": 0,
+  "copper_layers": 2,
+  "socket_pitch_mm": 2.54,
+  "row_spacing_nominal_mm": 25.4,
+  "socket_drill_mm": 1,
+  "physical_fit_verified": false,
+  "buzzer_external": true,
+  "manufacturing_files_exported": false
+}

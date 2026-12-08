@@ -1,0 +1,36 @@
+{
+  "components": 5,
+  "u1_pads": 38,
+  "verified_nets": {
+    "BUZZER_CTRL": [
+      "R1.1",
+      "U1.9"
+    ],
+    "BASE": [
+      "Q1.2",
+      "R1.2"
+    ],
+    "BUZZER_LOW": [
+      "BZ1.2",
+      "D1.2",
+      "Q1.1"
+    ],
+    "USB_5V": [
+      "BZ1.1",
+      "D1.1",
+      "U1.19"
+    ],
+    "GND": [
+      "Q1.3",
+      "U1.14",
+      "U1.32",
+      "U1.38"
+    ]
+  },
+  "tracks": 0,
+  "board_size_mm": [
+    80,
+    66
+  ],
+  "status": "placement_only_unrouted_measure_board_before_manufacturing"
+}

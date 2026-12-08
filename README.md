@@ -92,6 +92,16 @@ v4l2-ctl --list-devices
 
 Chọn thiết bị video thuộc DV20. Mở `http://<IP-Radxa>:8765` trên máy xem. `--preview-fps 5` giới hạn tốc độ gửi ảnh lên dashboard. Để điều khiển còi thật, nối ESP32 bằng USB và thêm `--esp32-port /dev/ttyUSB0` nếu bo nhận đúng tên này. [Thiết lập Radxa](docs/features/radxa.md) · [Đấu nối và nạp ESP-IDF](esp32_buzzer_idf/README.md)
 
+### NPU trên Radxa ROCK 4D
+
+Hai classifier mắt và ngáp đã có bản RKNN FP16 cho RK3576. Gói NPU giữ YuNet trên CPU và chạy classifier qua RKNN Lite2 2.3.2. Simulator khớp nhãn ONNX ở 46/46 mẫu. Chưa xác nhận suy luận hoặc FPS trên NPU thật.
+
+```bash
+.venv/bin/python -m driver_monitor serve --config configs/camera_radxa_npu_20261207.yaml --source /dev/video0 --backend rknn --host 0.0.0.0 --port 8765
+```
+
+Cài SDK và đóng gói theo [hướng dẫn NPU](reports/npu_20261207/README.md). [PCB và schematic ESP32 mới nhất](esp32_buzzer_idf/kicad/devkitc_v4/README.md).
+
 ## Configuration
 
 | Bạn đang chạy gì? | Cấu hình và bộ model |
@@ -113,6 +123,18 @@ Mỗi cấu hình YAML chọn một manifest chứa tên lớp, quy tắc tiền
 | [frontend/](frontend/) | Dashboard web, ứng dụng Expo và mã dùng chung cho máy khách. |
 | [data_collection/](data_collection/) · [notebooks/](notebooks/) | Quy trình thu, gán nhãn và huấn luyện. Dữ liệu camera cá nhân được lưu tại máy. |
 | [tests/](tests/) · [docs/features/](docs/features/) | Kiểm thử và tài liệu kỹ thuật theo chức năng. |
+
+### Tìm nhanh trong DA2
+
+| Bạn cần | Vị trí |
+| --- | --- |
+| Viết báo cáo hoặc chuẩn bị vấn đáp | `BaocaoDA/` ở máy. Các đề cương ở `BaocaoDA/De_cuong/`. |
+| Chạy camera thật trên laptop hoặc Radxa | [Hướng dẫn chạy](HUONG_DAN_CHAY_CHUONG_TRINH.md) |
+| Cài thư viện và huấn luyện | [Thư viện Python](requirements/) · [Notebook](notebooks/) |
+| Xem bản cũ và các lượt kiểm thử đã lưu | [Lưu trữ](Luu_tru/README.md) |
+| Tìm mã nguồn, firmware và kết quả kiểm thử | [Cấu trúc thư mục](docs/REPOSITORY_STRUCTURE.md) |
+
+[Hướng dẫn dashboard](docs/guides/DASHBOARD.md) · [Hướng dẫn triển khai Radxa](docs/guides/DEPLOY_RADXA.md)
 
 ## Results
 

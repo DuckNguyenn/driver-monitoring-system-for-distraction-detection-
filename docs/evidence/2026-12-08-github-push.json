@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-08",
+  "target_branch": "main",
+  "base_commit": "0764e0e219fb256b984e4a1b67334b690a5f175b",
+  "local_python": {
+    "tests_total": 230,
+    "tests_skipped": 0,
+    "software_checks_passed": true,
+    "pip_check": {
+      "passed": true,
+      "output": "No broken requirements found."
+    },
+    "firmware_host_simulator": {
+      "passed": true,
+      "output": "Firmware: startup, ACK, heartbeat, TTL, malformed command, overflow and millis rollover PASS",
+      "sketch_sha256": "327a67611cc3e32e4e0fb123431a86a00d04c2dc7d6407b52234aade6574572d"
+    }
+  },
+  "exported_python": {
+    "tests_total": 230,
+    "tests_skipped": 27,
+    "software_checks_passed": true,
+    "technical_video": {
+      "passed": null,
+      "skipped": true,
+      "note": "Local video and per-frame evidence are not distributed with the repository.",
+      "real_cabin_accuracy_test": false
+    }
+  },
+  "typescript_passed": true,
+  "client_tests_passed": 10,
+  "web_tests_passed": 3,
+  "npu_build_from_exported_source": {
+    "bundle": "dist\\DA2-npu.zip",
+    "sha256": "c12886cce2b93b5facb940d975fc5df95cff63592d23ae47cc5c2bc87dee4e55",
+    "bytes": 22818035,
+    "files": 91,
+    "backend": "rknn",
+    "relocation_checksums_passed": true,
+    "source_configuration_preserved": true,
+    "onnx_smoke": [
+      {
+        "Closed": 0.9545827756899574,
+        "Open": 0.045417224310042595
+      },
+      {
+        "no_yawn": 0.7017723321914673,
+        "yawn": 0.2982276678085327
+      }
+    ],
+    "dashboard_smoke": {
+      "static_assets": 2,
+      "authenticated_api": true,
+      "new_session_empty": true
+    },
+    "npu_inference_tested": false,
+    "physical_board_tested": false
+  },
+  "credential_pattern_matches": [],
+  "prompt_filenames_in_tree": false,
+  "personal_videos_and_face_reports_kept_local": true,
+  "public_npu_probes": {
+    "eye": 16,
+    "yawn": 30
+  },
+  "npu_on_physical_board_tested": false
+}

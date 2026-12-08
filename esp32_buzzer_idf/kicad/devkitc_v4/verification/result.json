@@ -1,0 +1,26 @@
+{
+  "zone": "GND_BOTTOM",
+  "net": "GND",
+  "layer": "B.Cu",
+  "board_size_mm": [
+    42,
+    55
+  ],
+  "zone_area_mm2": 1851.036,
+  "clearance_mm": 0.5,
+  "gpio0_to_pour_mm": 0.5005,
+  "connected_pads": [
+    "Q1.3",
+    "U1.14",
+    "U1.32",
+    "U1.38"
+  ],
+  "antenna_keepout_overlap_mm2": 0,
+  "routed_segments": 18,
+  "unconnected_pads": 0,
+  "drc_violations": 0,
+  "schematic_parity_issues": 0,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "physically_tested": false
+}

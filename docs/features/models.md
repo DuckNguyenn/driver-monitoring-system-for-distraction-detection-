@@ -1,4 +1,4 @@
-# Model và profile
+﻿# Model và profile
 
 ## Kiến trúc đang sử dụng
 
@@ -12,11 +12,11 @@ Preprocessing RGB, resize cạnh ngắn/center crop, bilinear và normalization 
 | Vai trò | Nguồn chọn |
 |---|---|
 | Mặc định serve trên PC | `configs/camera_pc.yaml`; hiện tham chiếu yawn_camera_refined |
-| Profile người dùng chọn gần nhất | `models/yawn_kaggle_near_medium/runtime.yaml` |
-| Mắt của profile trên | `models/eye_refined_v4/best_eye.onnx` |
-| Ngáp của profile trên | `models/yawn_kaggle_near_medium/best_yawn.onnx` |
+| Profile NPU ngày 07/12 | configs/camera_radxa_npu_20261207.yaml |
+| Mắt của profile NPU | models/eye_yawn_npu_20261207/best_eye.rknn, nguồn eye_yawn_win104001_v2 |
+| Ngáp của profile NPU | models/eye_yawn_npu_20261207/best_yawn.rknn, nguồn yawn_20261206 |
 | Auto-glasses | Opt-in, nhánh riêng; xem [glasses](glasses.md) |
-| Model trong ZIP Radxa hiện dùng | `models/eye.onnx`, `models/yawn.onnx`, manifest portable của near/medium |
+| Model trong ZIP NPU 07/12 | models/eye.rknn và models/yawn.rknn, FP16 RK3576 |
 
 Hash ONNX profile near/medium:
 
@@ -39,4 +39,4 @@ nhận artifact đúng hash trước khi chạy. Model RKNN nền cũ khác mode
 python -m unittest tests.test_models_vision tests.test_eye_classifier -v
 ```
 
-[Nguồn/giấy phép model](../../models/README.md), [hướng dẫn đầy đủ](../../README_DRIVER_MONITOR.md).
+[Nguồn/giấy phép model](../../models/README.md), [hướng dẫn đầy đủ](../guides/README_DRIVER_MONITOR.md).

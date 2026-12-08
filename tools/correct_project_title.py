@@ -23,13 +23,13 @@ def backup(path):
 def main():
     source = REPORT.with_suffix('.md')
     for path in (REPORT, REPORT.with_suffix('.pdf'), source, ROOT/'README.md',
-                 ROOT/'README_DRIVER_MONITOR.md', ROOT/'tools/build_project_style_report.py'):
+                 ROOT/'docs/guides/README_DRIVER_MONITOR.md', ROOT/'tools/build_project_style_report.py'):
         backup(path)
     content = source.read_text(encoding='utf-8')
     content, n = re.subn(r'^Tên đề tài: .+$', 'Tên đề tài: '+TITLE, content, flags=re.MULTILINE)
     assert n == 2, 'Expected two explicit project-title declarations'
     source.write_text(content, encoding='utf-8')
-    for name in ('README.md', 'README_DRIVER_MONITOR.md'):
+    for name in ('README.md', 'docs/guides/README_DRIVER_MONITOR.md'):
         path=ROOT/name
         content=path.read_text(encoding='utf-8').splitlines(keepends=True)
         content[0]='# '+TITLE+'\n'

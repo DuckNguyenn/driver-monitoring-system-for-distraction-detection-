@@ -82,13 +82,13 @@ foreach ($cleanupCodeDir in @('driver_monitor','tools','tests','camera_classical
 # Protect source, active/reference models, data, videos, and current deliverables.
 $cleanupProtected = @{}
 $cleanupProtectedFiles = @()
-foreach ($cleanupKeptDir in @('driver_monitor','configs','scripts','esp32_buzzer','data_reviews','tests\fixtures','report_assets','models\eye_refined','models\eye_refined_v4','models\smile_refined','models\yawn_camera_refined')) {
+foreach ($cleanupKeptDir in @('driver_monitor','configs','scripts','esp32_buzzer_idf\main','Luu_tru\esp32_buzzer','data_reviews','tests\fixtures','report_assets','models\eye_refined','models\eye_refined_v4','models\smile_refined','models\yawn_camera_refined')) {
     $cleanupProtectedFiles += Get-ChildItem -LiteralPath (Join-Path $cleanupRoot $cleanupKeptDir) -File -Recurse -Force | Where-Object { $_.Extension -notin @('.pyc','.pyo') }
 }
 $cleanupProtectedFiles += Get-ChildItem -LiteralPath (Join-Path $cleanupRoot 'models') -File -Force
 $cleanupProtectedFiles += Get-ChildItem -LiteralPath (Join-Path $cleanupRoot 'reports') -File -Force | Where-Object { $_.Extension -in @('.avi','.docx','.pdf') -and $_.Name -notlike '~$*' }
 $cleanupProtectedFiles += Get-ChildItem -LiteralPath (Join-Path $cleanupRoot 'reports\yawn_camera_check') -File -Force | Where-Object { $_.Extension -eq '.avi' -or $_.Name -like '*.timestamps.json' }
-foreach ($cleanupKeptFile in @('camera_classical\best_eye.pt','camera_classical\best_yawn.pt','train_eye_classifier.ipynb','train_yawn_classifier.ipynb','requirements-host.lock.txt','requirements-runtime.txt','requirements-rknn-linux.lock.txt','.venv\pyvenv.cfg','.venv\Scripts\python.exe','.venv-rknn\pyvenv.cfg','BAO_CAO_DA2_HE_THONG_GIAM_SAT_TAI_XE.docx','reports\BAO_CAO_GIAM_SAT_BUON_NGU_HOAN_THIEN.md','reports\reference_style\system_design_scope\scope_audit.json')) {
+foreach ($cleanupKeptFile in @('camera_classical\best_eye.pt','camera_classical\best_yawn.pt','notebooks\train_eye_classifier.ipynb','notebooks\train_yawn_classifier.ipynb','requirements\host.lock.txt','requirements\runtime.txt','requirements\rknn-linux.lock.txt','.venv\pyvenv.cfg','.venv\Scripts\python.exe','.venv-rknn\pyvenv.cfg','Luu_tru\Bao_cao\Bao_cao_goc.docx','reports\BAO_CAO_GIAM_SAT_BUON_NGU_HOAN_THIEN.md','reports\reference_style\system_design_scope\scope_audit.json')) {
     $cleanupProtectedFiles += Get-Item -LiteralPath (Join-Path $cleanupRoot $cleanupKeptFile) -Force
 }
 foreach ($cleanupProtectedFile in $cleanupProtectedFiles) {

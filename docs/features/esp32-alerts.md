@@ -17,6 +17,22 @@ Lỗi UART làm tắt còi và hủy phần dòng lỗi; host yêu cầu tắt k
 
 ## Ranh giới vận hành
 
+Ngày 05/12/2026 người dùng xác nhận board USB kiểu ESP32-DevKitC 38 chân.
+[Project KiCad hiện tại](../../esp32_buzzer_idf/kicad/devkitc_38pin/README.md) dùng hai hàng 19 chân,
+GPIO25 tại pad 9 → R1 820 Ω → BC547, bỏ điện trở kéo xuống 10 kΩ theo yêu cầu trước đó.
+Symbol/footprint Espressif được gắn ở phạm vi project. ERC 0 lỗi/cảnh báo.
+PCB bố trí ban đầu có 0 lỗi DRC hình học, 0 lỗi parity, còn 9 kết nối chưa đi dây.
+Khoảng cách hai hàng khoảng 25,4 mm chưa đo trên board thật; chưa đủ điều kiện gia công.
+
+Theo yêu cầu thu gọn, [PCB 42 × 55 mm](../../esp32_buzzer_idf/kicad/devkitc_compact/README.md)
+đặt driver còi bên phải socket ESP32, đã đi dây hai lớp, chưa đo/lắp phần cứng.
+Giữ bản 80 × 66 mm để đối chiếu; báo cáo ERC/DRC mới nằm trong project nhỏ gọn.
+
+[Bản V2](../../esp32_buzzer_idf/kicad/devkitc_compact_v2/README.md) chuyển cụm còi sang trái,
+đi tất cả đường dây trên B.Cu để dễ kiểm tra. DRC 0 vi phạm, 0 kết nối hở, 0 lỗi parity.
+
+[Bản V3](../../esp32_buzzer_idf/kicad/devkitc_compact_v3_gnd/README.md) dùng vùng đồng B.Cu nối bốn pad GND. Khe quanh GPIO0 đạt 0,50 mm. Vùng đồng nằm ngoài vùng cấm anten.
+
 Ngày 13/11: extension VS Code ESP-IDF 2.3.0 tự dò cổng lỗi với tên chip `ESP32-D0WD-V3`.
 Parser trong extension bỏ dấu `-` rồi so sánh toàn bộ tên chip với target `esp32`, nên loại COM5.
 Replay trực tiếp parser đã tái hiện: tên đầy đủ trả null, tên `ESP32` trả COM5.
@@ -33,7 +49,7 @@ Nếu còn lỗi, dùng ESP-IDF Terminal: `idf.py -p COM5 flash` tại `esp32_bu
 
 ## Thao tác và bằng chứng
 
-[Nối dây, nạp và kiểm tra watchdog](../../esp32_buzzer/README.md).
+[Nối dây, nạp và kiểm tra watchdog](../../esp32_buzzer_idf/README.md).
 Code và host simulator không đồng nghĩa đã nạp ESP32/đo còi trên Radxa.
 Ngày 13/11, người dùng chạy `python tools/test_esp32.py --port COM5` và gửi `ACK test passed`.
 Đây là bằng chứng giao thức từ terminal người dùng, không phải quan sát phần cứng trực tiếp của agent.

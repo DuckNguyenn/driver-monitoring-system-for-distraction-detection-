@@ -174,7 +174,7 @@ Mở URL Vite in ra, thường là `http://localhost:5173`; nhập URL API `http
 npm.cmd run build:web
 ```
 
-Sau khi build xong, dùng lại web trên cổng 8765. Thông tin chi tiết ở [DASHBOARD](DASHBOARD.md).
+Sau khi build xong, dùng lại web trên cổng 8765. Thông tin chi tiết ở [DASHBOARD](docs/guides/DASHBOARD.md).
 
 ## 10. Chạy trên Radxa qua SSH
 
@@ -196,7 +196,7 @@ cd ~/DA2
 
 Mở `http://IP_LAN_RADXA:8765` trên thiết bị cùng LAN. Thêm `--esp32-port /dev/ttyUSB0` khi đã xác định đúng thiết bị; `/dev/ttyACM0` hoặc đường dẫn by-id cũng có thể được dùng. `--display` chỉ dành cho phiên có màn hình/desktop phù hợp, SSH headless dùng web.
 
-Camera/serial có thể đổi sau rút/cắm. Kiểm tra `v4l2-ctl --list-devices`, `ls /dev/serial/by-id/` và `hostname -I` trên bo; không suy IP Radxa từ IP Windows. Xem [triển khai Radxa](DEPLOY_RADXA.md).
+Camera/serial có thể đổi sau rút/cắm. Kiểm tra `v4l2-ctl --list-devices`, `ls /dev/serial/by-id/` và `hostname -I` trên bo; không suy IP Radxa từ IP Windows. Xem [triển khai Radxa](docs/guides/DEPLOY_RADXA.md).
 
 ## 11. RKNN/NPU và tự khởi động bằng systemd
 

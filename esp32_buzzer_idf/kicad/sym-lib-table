@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "DA2_Modules")(type "KiCad")(uri "${KIPRJMOD}/DA2_Modules.kicad_sym")(options "")(descr "DA2 ESP32 board headers"))
+)

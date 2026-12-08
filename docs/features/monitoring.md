@@ -25,6 +25,8 @@ Nguồn thật của tham số là MonitorConfig và YAML đang chọn; con số
   Khi phát lại ở tốc độ lấy mẫu gốc, hai clip nói chuyện `04_talking` và `05_head_turn`
   giảm từ 2 và 1 sự kiện xuống 0; `01_yawn_clear` vẫn ghi 1 sự kiện. Đây là clip hiệu chỉnh.
   Gói chạy riêng trên Radxa nằm ở `dist/DA2-dv20-speech.zip`.
+- Trên laptop, [cấu hình ngáp 30/11](../../configs/camera_pc_yawn_20261130.yaml) xác nhận khi P đã lọc ≥0,65 đủ 1,5 giây hoặc ≥0,75 đủ 1,4 giây.
+  Phát lại cùng model ONNX sau khi giảm từ 2 xuống 1,5 giây: `04_talking` tăng từ 0 lên 1 lần đếm nhầm (10,33 s), `05_head_turn` giữ 0 và `01_yawn_clear` giữ 1 lần (7,38 s).
 - Một lần ngáp chỉ ghi lịch sử; nhiều ngáp hoặc blink tăng tạo WARNING.
 - ALERT kết hợp các bằng chứng theo Monitor; client không tự tái tính từ biểu đồ.
 - Gap >250 ms, timestamp đảo/frame cũ hoặc quan sát không hợp lệ ngắt chuỗi xác nhận.

@@ -454,7 +454,7 @@ def build():
         ROOT/"reports/yawn_camera_check/candidate.regression.json",
         ROOT/"reports/eye_classifier_verification.json",ROOT/"models/smile_refined/evaluation.json",
         Path(r"C:\Users\P1 Gen 5\Downloads\ung-dung-xu-ly-anh-iot-trong-giam-sat-tai-xe-tren-o-to.pdf"),
-        ROOT/"BAO_CAO_DA2_HE_THONG_GIAM_SAT_TAI_XE.docx",
+        ROOT/"Luu_tru/Bao_cao/Bao_cao_goc.docx",
     ]:
         references[str(path)]=hashlib.sha256(path.read_bytes()).hexdigest()
     evidence={"output":str(TARGET),"source_hashes":references,"blank_headings":checks,

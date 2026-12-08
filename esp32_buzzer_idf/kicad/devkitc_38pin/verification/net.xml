@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\P1 Gen 5\Downloads\DA2\esp32_buzzer_idf\kicad\devkitc_38pin\DA2_ESP32_DevKitC_38pin.kicad_sch</source>
+    <date>2026-12-05T11:10:44</date>
+    <tool>Eeschema 10.0.3</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>DA2 — ESP32-DevKitC 38 pin + BC547 + buzzer</title>
+        <company>DA2</company>
+        <rev>4.0</rev>
+        <date>2026-12-05</date>
+        <source>DA2_ESP32_DevKitC_38pin.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="BZ1">
+      <value>Buzzer active 5 V</value>
+      <footprint>Connector_Wire:SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm</footprint>
+      <fields>
+        <field name="Footprint">Connector_Wire:SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="Buzzer" description="Buzzer, polarized"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DA2_ESP32_DevKitC_38pin.kicad_sch"/>
+      <property name="ki_keywords" value="quartz resonator ceramic"/>
+      <property name="ki_fp_filters" value="*Buzzer*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5df815e7-6c70-565d-aeac-3d5523ba3f86</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>1N4007</value>
+      <footprint>Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="D" description="Diode"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DA2_ESP32_DevKitC_38pin.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b518b869-fdcc-5ca1-86b5-2ae12e752a22</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>BC547</value>
+      <footprint>Package_TO_SOT_THT:TO-92_Inline</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Transistor_BJT" part="Q_NPN_CBE" description="NPN transistor, collector/base/emitter"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DA2_ESP32_DevKitC_38pin.kicad_sch"/>
+      <property name="ki_keywords" value="BJT"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1ed9bd9b-96df-501f-b087-3cd837fc178c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>820 Ohm</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DA2_ESP32_DevKitC_38pin.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e9b5fec-e2c0-5456-b2c6-0445c9f85d11</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ESP32-DevKitC (38 pin)</value>
+      <footprint>DA2_Espressif:ESP32-DevKitC</footprint>
+      <fields>
+        <field name="Footprint">DA2_Espressif:ESP32-DevKitC</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DA2_Espressif" part="ESP32-DevKitC" description="Development Kit"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="DA2_ESP32_DevKitC_38pin.kicad_sch"/>
+      <property name="ki_keywords" value="ESP32"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3395a1f-973b-5e91-b05b-3c0f2e8ed2cb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="13"/>
+            <pin num="15"/>
+            <pin num="12"/>
+            <pin num="23"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="19"/>
+            <pin num="14"/>
+            <pin num="38"/>
+            <pin num="32"/>
+            <pin num="1"/>
+            <pin num="35"/>
+            <pin num="34"/>
+            <pin num="25"/>
+            <pin num="24"/>
+            <pin num="26"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="33"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="27"/>
+            <pin num="28"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="DA2_Espressif" part="ESP32-DevKitC">
+      <description>Development Kit</description>
+      <docs>https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32/hw-reference/esp32/get-started-devkitc.html</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP32-DevKitC</field>
+        <field name="Footprint">DA2_Espressif:ESP32-DevKitC</field>
+        <field name="Datasheet">https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32/hw-reference/esp32/get-started-devkitc.html</field>
+        <field name="Description">Development Kit</field>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="power_in"/>
+        <pin num="2" name="CHIP_PU" type="input"/>
+        <pin num="3" name="SENSOR_VP/GPIO36/ADC1_CH0" type="input"/>
+        <pin num="4" name="SENSOR_VN/GPIO39/ADC1_CH3" type="input"/>
+        <pin num="5" name="VDET_1/GPIO34/ADC1_CH6" type="input"/>
+        <pin num="6" name="VDET_2/GPIO35/ADC1_CH7" type="input"/>
+        <pin num="7" name="32K_XP/GPIO32/ADC1_CH4" type="bidirectional"/>
+        <pin num="8" name="32K_XN/GPIO33/ADC1_CH5" type="bidirectional"/>
+        <pin num="9" name="DAC_1/ADC2_CH8/GPIO25" type="bidirectional"/>
+        <pin num="10" name="DAC_2/ADC2_CH9/GPIO26" type="bidirectional"/>
+        <pin num="11" name="ADC2_CH7/GPIO27" type="bidirectional"/>
+        <pin num="12" name="MTMS/GPIO14/ADC2_CH6" type="bidirectional"/>
+        <pin num="13" name="MTDI/GPIO12/ADC2_CH5" type="bidirectional"/>
+        <pin num="14" name="GND" type="power_in"/>
+        <pin num="15" name="MTCK/GPIO13/ADC2_CH4" type="bidirectional"/>
+        <pin num="16" name="SD_DATA2/GPIO9" type="bidirectional"/>
+        <pin num="17" name="SD_DATA3/GPIO10" type="bidirectional"/>
+        <pin num="18" name="CMD" type="bidirectional"/>
+        <pin num="19" name="5V" type="power_in"/>
+        <pin num="20" name="SD_CLK/GPIO6" type="bidirectional"/>
+        <pin num="21" name="SD_DATA0/GPIO7" type="bidirectional"/>
+        <pin num="22" name="SD_DATA1/GPIO8" type="bidirectional"/>
+        <pin num="23" name="MTDO/GPIO15/ADC2_CH3" type="bidirectional"/>
+        <pin num="24" name="ADC2_CH2/GPIO2" type="bidirectional"/>
+        <pin num="25" name="GPIO0/BOOT/ADC2_CH1" type="bidirectional"/>
+        <pin num="26" name="ADC2_CH0/GPIO4" type="bidirectional"/>
+        <pin num="27" name="GPIO16" type="bidirectional"/>
+        <pin num="28" name="GPIO17" type="bidirectional"/>
+        <pin num="29" name="GPIO5" type="bidirectional"/>
+        <pin num="30" name="GPIO18" type="bidirectional"/>
+        <pin num="31" name="GPIO19" type="bidirectional"/>
+        <pin num="32" name="GND" type="passive"/>
+        <pin num="33" name="GPIO21" type="bidirectional"/>
+        <pin num="34" name="U0RXD/GPIO3" type="bidirectional"/>
+        <pin num="35" name="U0TXD/GPIO1" type="bidirectional"/>
+        <pin num="36" name="GPIO22" type="bidirectional"/>
+        <pin num="37" name="GPIO23" type="bidirectional"/>
+        <pin num="38" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Buzzer">
+      <description>Buzzer, polarized</description>
+      <footprints>
+        <fp>*Buzzer*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">BZ</field>
+        <field name="Value">Buzzer</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Buzzer, polarized</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D">
+      <description>Diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Diode</field>
+        <field name="Sim.Device">D</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_BJT" part="Q_NPN_CBE">
+      <description>NPN transistor, collector/base/emitter</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_NPN_CBE</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">NPN transistor, collector/base/emitter</field>
+        <field name="Sim.Device">NPN</field>
+        <field name="Sim.Pins">1=C 2=B 3=E</field>
+      </fields>
+      <pins>
+        <pin num="1" name="C" type="passive"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="E" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="DA2_Espressif">
+      <uri>${KIPRJMOD}/DA2_Espressif.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="Transistor_BJT">
+      <uri>${KICAD10_SYMBOL_DIR}/Transistor_BJT.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/BASE" class="Default">
+      <node ref="Q1" pin="2" pinfunction="B_2" pintype="input"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+    </net>
+    <net code="2" name="/BUZZER_CTRL" class="Default">
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="DAC_1/ADC2_CH8/GPIO25_9" pintype="bidirectional"/>
+    </net>
+    <net code="3" name="/BUZZER_LOW" class="Default">
+      <node ref="BZ1" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="C_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/USB_5V" class="Default">
+      <node ref="BZ1" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="5V_19" pintype="power_in"/>
+    </net>
+    <net code="5" name="GND" class="Default">
+      <node ref="Q1" pin="3" pinfunction="E_3" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="GND_14" pintype="power_in"/>
+      <node ref="U1" pin="32" pinfunction="GND_32" pintype="passive"/>
+      <node ref="U1" pin="38" pinfunction="GND_38" pintype="passive"/>
+    </net>
+    <net code="6" name="unconnected-(U1-3V3-Pad1)" class="Default">
+      <node ref="U1" pin="1" pinfunction="3V3_1" pintype="power_in+no_connect"/>
+    </net>
+    <net code="7" name="unconnected-(U1-32K_XN/GPIO33/ADC1_CH5-Pad8)" class="Default">
+      <node ref="U1" pin="8" pinfunction="32K_XN/GPIO33/ADC1_CH5_8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="8" name="unconnected-(U1-32K_XP/GPIO32/ADC1_CH4-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="32K_XP/GPIO32/ADC1_CH4_7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="9" name="unconnected-(U1-ADC2_CH0/GPIO4-Pad26)" class="Default">
+      <node ref="U1" pin="26" pinfunction="ADC2_CH0/GPIO4_26" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="10" name="unconnected-(U1-ADC2_CH2/GPIO2-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="ADC2_CH2/GPIO2_24" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="11" name="unconnected-(U1-ADC2_CH7/GPIO27-Pad11)" class="Default">
+      <node ref="U1" pin="11" pinfunction="ADC2_CH7/GPIO27_11" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="12" name="unconnected-(U1-CHIP_PU-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="CHIP_PU_2" pintype="input+no_connect"/>
+    </net>
+    <net code="13" name="unconnected-(U1-CMD-Pad18)" class="Default">
+      <node ref="U1" pin="18" pinfunction="CMD_18" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="14" name="unconnected-(U1-DAC_2/ADC2_CH9/GPIO26-Pad10)" class="Default">
+      <node ref="U1" pin="10" pinfunction="DAC_2/ADC2_CH9/GPIO26_10" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="15" name="unconnected-(U1-GPIO0/BOOT/ADC2_CH1-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="GPIO0/BOOT/ADC2_CH1_25" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="16" name="unconnected-(U1-GPIO5-Pad29)" class="Default">
+      <node ref="U1" pin="29" pinfunction="GPIO5_29" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="17" name="unconnected-(U1-GPIO16-Pad27)" class="Default">
+      <node ref="U1" pin="27" pinfunction="GPIO16_27" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="18" name="unconnected-(U1-GPIO17-Pad28)" class="Default">
+      <node ref="U1" pin="28" pinfunction="GPIO17_28" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="19" name="unconnected-(U1-GPIO18-Pad30)" class="Default">
+      <node ref="U1" pin="30" pinfunction="GPIO18_30" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="20" name="unconnected-(U1-GPIO19-Pad31)" class="Default">
+      <node ref="U1" pin="31" pinfunction="GPIO19_31" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="21" name="unconnected-(U1-GPIO21-Pad33)" class="Default">
+      <node ref="U1" pin="33" pinfunction="GPIO21_33" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="22" name="unconnected-(U1-GPIO22-Pad36)" class="Default">
+      <node ref="U1" pin="36" pinfunction="GPIO22_36" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="23" name="unconnected-(U1-GPIO23-Pad37)" class="Default">
+      <node ref="U1" pin="37" pinfunction="GPIO23_37" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="24" name="unconnected-(U1-MTCK/GPIO13/ADC2_CH4-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="MTCK/GPIO13/ADC2_CH4_15" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="25" name="unconnected-(U1-MTDI/GPIO12/ADC2_CH5-Pad13)" class="Default">
+      <node ref="U1" pin="13" pinfunction="MTDI/GPIO12/ADC2_CH5_13" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="26" name="unconnected-(U1-MTDO/GPIO15/ADC2_CH3-Pad23)" class="Default">
+      <node ref="U1" pin="23" pinfunction="MTDO/GPIO15/ADC2_CH3_23" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="27" name="unconnected-(U1-MTMS/GPIO14/ADC2_CH6-Pad12)" class="Default">
+      <node ref="U1" pin="12" pinfunction="MTMS/GPIO14/ADC2_CH6_12" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="28" name="unconnected-(U1-SD_CLK/GPIO6-Pad20)" class="Default">
+      <node ref="U1" pin="20" pinfunction="SD_CLK/GPIO6_20" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="29" name="unconnected-(U1-SD_DATA0/GPIO7-Pad21)" class="Default">
+      <node ref="U1" pin="21" pinfunction="SD_DATA0/GPIO7_21" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="30" name="unconnected-(U1-SD_DATA1/GPIO8-Pad22)" class="Default">
+      <node ref="U1" pin="22" pinfunction="SD_DATA1/GPIO8_22" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(U1-SD_DATA2/GPIO9-Pad16)" class="Default">
+      <node ref="U1" pin="16" pinfunction="SD_DATA2/GPIO9_16" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(U1-SD_DATA3/GPIO10-Pad17)" class="Default">
+      <node ref="U1" pin="17" pinfunction="SD_DATA3/GPIO10_17" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(U1-SENSOR_VN/GPIO39/ADC1_CH3-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="SENSOR_VN/GPIO39/ADC1_CH3_4" pintype="input+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(U1-SENSOR_VP/GPIO36/ADC1_CH0-Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="SENSOR_VP/GPIO36/ADC1_CH0_3" pintype="input+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(U1-U0RXD/GPIO3-Pad34)" class="Default">
+      <node ref="U1" pin="34" pinfunction="U0RXD/GPIO3_34" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(U1-U0TXD/GPIO1-Pad35)" class="Default">
+      <node ref="U1" pin="35" pinfunction="U0TXD/GPIO1_35" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(U1-VDET_1/GPIO34/ADC1_CH6-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="VDET_1/GPIO34/ADC1_CH6_5" pintype="input+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(U1-VDET_2/GPIO35/ADC1_CH7-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="VDET_2/GPIO35/ADC1_CH7_6" pintype="input+no_connect"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,54 @@
+** Drc report for DA2_ESP32_DevKitC_38pin.kicad_pcb **
+** Created on 2026-12-05T11:14:25 **
+** Report includes: Errors, Warnings **
+
+** Found 0 DRC violations **
+
+** Found 9 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(117.0000 mm, 88.0000 mm): PTH pad 1 [/BUZZER_LOW] of Q1
+    @(119.6000 mm, 67.0000 mm): PTH pad 2 [/BUZZER_LOW] of BZ1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.6000 mm, 67.0000 mm): PTH pad 2 [/BUZZER_LOW] of BZ1
+    @(120.1600 mm, 56.0000 mm): PTH pad 2 [/BUZZER_LOW] of D1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.6200 mm, 78.0000 mm): PTH pad 2 [/BASE] of R1
+    @(118.2700 mm, 88.0000 mm): PTH pad 2 [/BASE] of Q1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.0000 mm, 88.0200 mm): PTH pad 14 [GND] of U1
+    @(85.4000 mm, 70.2400 mm): PTH pad 32 [GND] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(85.4000 mm, 70.2400 mm): PTH pad 32 [GND] of U1
+    @(85.4000 mm, 55.0000 mm): PTH pad 38 [GND] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.5400 mm, 88.0000 mm): PTH pad 3 [GND] of Q1
+    @(85.4000 mm, 70.2400 mm): PTH pad 32 [GND] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.0000 mm, 100.7200 mm): PTH pad 19 [/USB_5V] of U1
+    @(115.0000 mm, 67.0000 mm): PTH pad 1 [/USB_5V] of BZ1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.0000 mm, 67.0000 mm): PTH pad 1 [/USB_5V] of BZ1
+    @(110.0000 mm, 56.0000 mm): PTH pad 1 [/USB_5V] of D1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.0000 mm, 75.3200 mm): PTH pad 9 [/BUZZER_CTRL] of U1
+    @(102.0000 mm, 78.0000 mm): PTH pad 1 [/BUZZER_CTRL] of R1
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

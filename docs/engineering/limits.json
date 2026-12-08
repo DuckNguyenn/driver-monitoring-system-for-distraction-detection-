@@ -64,7 +64,7 @@
         "frontend/*",
         "tools/*",
         "scripts/*",
-        "esp32_buzzer/*",
+        "Luu_tru/esp32_buzzer/*",
         "esp32_buzzer_idf/*"
       ],
       "max_lines": 400,
@@ -72,6 +72,11 @@
     }
   ],
   "legacy_exceptions": {
+    "docs/guides/README_DRIVER_MONITOR.md": {
+      "max_lines": 278,
+      "max_bytes": 32337,
+      "reason": "Existing runtime guide relocated from the root on 2026-11-25; links now resolve from docs/guides."
+    },
     "tools/build_project_style_report.py": {
       "max_lines": 478,
       "max_bytes": 20919,

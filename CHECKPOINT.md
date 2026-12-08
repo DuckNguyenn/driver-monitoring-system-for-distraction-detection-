@@ -1,14 +1,23 @@
-# Checkpoint bàn giao — 2026-11-22, Asia/Bangkok
+﻿# Checkpoint bàn giao — 2026-12-08, Asia/Bangkok
 
-## Mục tiêu hiện tại và cách bắt đầu
+## Hiện tại
+
+- NPU: reports/npu_20261207/README.md. KiCad: esp32_buzzer_idf/kicad/devkitc_v4/.
+
+- Chưa chạy: docs/superpowers/plans/2026-12-02-kiem-thu-da2.md.
+
+- Giữ `configs/camera_pc_eye_yawn_win104001_v2_pose.yaml`. Ngáp 2/8. Ngước: `reports/eye_up_dec02/evaluation.json`.
+- Mắt 12/15 nhắm, 33/33 mở (cùng phiên). `reports/eye_up_222509/diagnostic.json`.
+
+- 25/11 [bố cục](docs/REPOSITORY_STRUCTURE.md), [kho cũ](Luu_tru/README.md). 52 test đạt, ONNX/web trên PC.
 
 - Radxa: `/root/DA2`, gói `dist/DA2.zip`. CSV 053127: 13+11 chu kỳ, 2 blink; thử `configs/dv20-blink-pose.yaml`.
 - 18/11 yawn: `.cache/yawn_radxa_20261118/KET_QUA.md` (Kaggle COMPLETE v1).
-- 22/11: `main` có `7669366`. 52 test đạt. [README](README.md) cập nhật tiến độ.
-- 14/11: 9 sơ đồ chờ duyệt ở `BaocaoDA/So_do_duyet_20261114/`; chưa thay Word. Mở `XEM_TRUOC.html`.
+- 29/11: [README](README.md) và 2 sơ đồ đã lên `main` tại `0764e0e`.
+- 30/11: `BaocaoDA/DA2_demo_hinh_4-1_moi.docx` sửa Chương 1–4, đổi ảnh trang 31; giữ Chương 5.
 - 13/11: ACK COM5 PASS theo log người dùng; còi/watchdog chưa xác nhận. [Chi tiết](docs/features/esp32-alerts.md).
-- 07/11: [profile pose thử nghiệm](configs/camera_video_pose_candidate.yaml) giảm chặn, clip 01: 0→3 blink. [Bằng chứng/việc tiếp theo](docs/evidence/2026-11-07-eye-motion-candidate.json); chưa test camera.
-- [Vision](docs/features/vision.md) · [Runtime](docs/features/runtime.md) · [Báo cáo](docs/features/reporting.md). Context <60k. Kiểm tra Git, giữ thay đổi cũ.
+- 07/11: [profile pose thử nghiệm](configs/camera_video_pose_candidate.yaml) giảm chặn, clip 01: 0→3 blink. [Chi tiết](docs/evidence/2026-11-07-eye-motion-candidate.json); chưa test camera.
+- [Feature](CONTEXT-MAP.md).
 
 ## Xuất bản GitHub ngày 28/10
 
@@ -44,13 +53,13 @@
 | --- | --- |
 | `BaocaoDA/Chuong2_test.docx` | Dùng bản này làm gốc cho mọi sửa tiếp; đã cập nhật trực tiếp |
 | [Chương 1 ngắn gọn](BaocaoDA/CHUONG_1_TONG_QUAN_NGAN_GON.docx) | 3 trang, đủ 1.1–1.7, 3 chú thích nguồn; đã review |
-| [Đề mục Chương 2](BaocaoDA/DE_MUC_CHUONG_2_DA_THONG_NHAT.md) | Bố cục theo bản người dùng, gồm chuỗi công đoạn xử lý ảnh |
-| [Ranh giới lý thuyết và thiết kế](BaocaoDA/RANH_GIOI_CO_SO_LY_THUYET_VA_THIET_KE.md) | Ghi nội dung dành cho Chương 3–5; chưa chèn vào các chương đó |
+| [Đề mục Chương 2](BaocaoDA/De_cuong/DE_MUC_CHUONG_2_DA_THONG_NHAT.md) | Bố cục theo bản người dùng, gồm chuỗi công đoạn xử lý ảnh |
+| [Ranh giới lý thuyết và thiết kế](BaocaoDA/De_cuong/RANH_GIOI_CO_SO_LY_THUYET_VA_THIET_KE.md) | Ghi nội dung dành cho Chương 3–5; chưa chèn vào các chương đó |
 | [Báo cáo đầy đủ](reports/BAO_CAO_GIAM_SAT_BUON_NGU_CHINH_SUA.docx) | Bản 77 trang kèm PDF/Markdown; chưa ghép Chương 1–2 review mới |
 
 - Chương 2 có 15 trang, 7 mục lớn, 27 tiểu mục và 6 mục con về công đoạn; 11 hình, 12 công thức (8 OMML + 4 ảnh công thức), 29 nguồn tham khảo.
 - File giữ cả 7 ảnh nhúng từ bản người dùng gửi. Công thức trích ROI và ký hiệu Laplace đã sửa; không đổi code/model/ngưỡng.
-- Các bản `CHUONG_2_CO_SO_LY_THUYET_NGAN_GON.docx` và `...CHINH_LY.docx` trong `BaocaoDA/` chỉ để đối chiếu, không phải bản hiện hành.
+- Bản Chương 2 cũ để đối chiếu nằm trong `Luu_tru/Bao_cao/`.
 - Nguồn mẫu DOCX: `C:\Users\P1 Gen 5\Downloads\ung-dung-xu-ly-anh-iot-trong-giam-sat-tai-xe-tren-o-to.docx`; đã đọc phần xử lý ảnh, không cần nạp toàn bộ báo cáo mẫu.
 - Nháp/build/QA lần tổ chức lại: `.cache/chapter2-test-flow/`; bằng chứng [chapter2-test-flow](docs/evidence/2026-10-25-chapter2-test-flow.json).
 - Không chạy lại các builder cũ để sửa một mục: chúng chưa phản ánh toàn bộ chỉnh sửa trực tiếp, đặc biệt ảnh mặt mới, và có thể đưa logo OpenCV trở lại.
@@ -63,7 +72,7 @@
 - Webcam mới là ảnh tham khảo cùng kiểu vỏ, góc trước, không phải chính tệp người dùng đính kèm; buzzer là ảnh minh họa linh kiện. Không tự bổ sung thông số kỹ thuật camera hoặc kết quả phần cứng.
 
 - Bản hiện hành: `BaocaoDA/Chuong3_test.docx`, 14 trang, 8 mục lớn, 25 tiểu mục, 7 hình và 3 bảng; chưa ghép báo cáo đầy đủ.
-- Hai subagent đề xuất/đánh giá chéo, chọn bố cục B8 tách nhận diện → sự kiện → quyết định. [Đề mục và đánh giá](BaocaoDA/DE_MUC_CHUONG_3_DA_DANH_GIA.md).
+- Hai subagent đề xuất/đánh giá chéo, chọn bố cục B8 tách nhận diện → sự kiện → quyết định. [Đề mục và đánh giá](BaocaoDA/De_cuong/DE_MUC_CHUONG_3_DA_DANH_GIA.md).
 - Chốt ESP32-WROOM-32 theo người dùng, ảnh bo tham khảo Espressif đúng module; sản phẩm nền trắng. Đệm đen letterbox giữ như dữ liệu kỹ thuật.
 - Người dùng đã cho phép công cụ khác draw.io, yêu cầu cao nhất là hình trực quan và mũi tên không chồng. Bản cuối dùng SVG với tuyến nối cố định và PNG độ phân giải cao (hình tổng quan mới 3920 × 2760); nguồn ở `report_assets/chapter3_design_20261025/`.
 - Tái dùng đúng khung mặt đã được cho phép ở Chương 2; minh họa được tính qua Vision/prepare_rgb. Ngáp dùng mặt mở rộng, ảnh xám chỉ đo chất lượng, không đưa Gaussian vào classifier.
@@ -72,7 +81,7 @@
 
 ## Đề mục Chương 4 ngày 25/10/2026
 
-- [Đề mục đề xuất](BaocaoDA/DE_MUC_CHUONG_4_DE_XUAT.md): Thi công và triển khai hệ thống, 7 mục lớn và 23 tiểu mục; nối tiếp bản Chương 3 chỉ dùng Radxa.
+- [Đề mục đề xuất](BaocaoDA/De_cuong/DE_MUC_CHUONG_4_DE_XUAT.md): Thi công và triển khai hệ thống, 7 mục lớn và 23 tiểu mục; nối tiếp bản Chương 3 chỉ dùng Radxa.
 - Trình tự: chuẩn bị → lắp ráp → dữ liệu/huấn luyện → phần mềm giám sát/cảnh báo → web → triển khai Radxa → vận hành. Độ chính xác/FPS/độ trễ thuộc Chương 5; bước chưa làm giữ trống.
 - Chưa chèn nội dung hoặc sửa Word; đề mục chưa được người dùng chốt. Giữ Chương 2–3 và các hình đã chỉnh.
 
@@ -120,8 +129,8 @@ git status --short --untracked-files=no
 ```
 
 - Lượt xuất bản sửa ignore, liên kết file cục bộ và fixture test; giữ nguyên báo cáo/model/firmware, không mở camera/serial.
-- Kiểm tra bàn giao 25/10: guard PASS; 16 test docs/context PASS ngoài sandbox. Lần đầu bị sandbox chặn thư mục tạm; chạy lại đạt. [Bằng chứng checkpoint](docs/evidence/2026-10-25-reporting-handoff.json).
-- Sau sửa Word: render bằng documents, xem các trang thay đổi và kiểm các trang còn lại; XML/ZIP check không thay thế visual QA.
+- Bàn giao 25/10: guard và 16 test docs/context đạt. [Bằng chứng checkpoint](docs/evidence/2026-10-25-reporting-handoff.json).
+- Sau sửa Word: render và kiểm bố cục từng trang.
 - Cần sửa công cụ context/docs: chạy thêm `.\.venv\Scripts\python.exe -X utf8 -m unittest tests.test_context_docs -v` theo workflow.
 - Khi chạy, kiểm camera/COM/IP hiện tại; firmware IDF mới cần nạp và thử bo. Báo cáo chờ feedback, không tự ghép chương hoặc khôi phục Tailscale.
 
@@ -132,5 +141,5 @@ Workspace: C:\Users\P1 Gen 5\Downloads\DA2.
 Đọc AGENTS.md, CHECKPOINT.md, CONTEXT-MAP.md rồi đúng feature; giữ context dưới 100k.
 Lệnh chạy ở HUONG_DAN_CHAY_CHUONG_TRINH.md; firmware mới ở esp32_buzzer_idf/, đã build, chưa nạp bo.
 Báo cáo hiện hành cục bộ: BaocaoDA/Chuong2_test.docx và Chuong3_test.docx; giữ chỉnh sửa/hình người dùng, không ghép chương, không mobile, mục trống giữ trống.
-Tailscale vẫn hoãn. Kiểm tra Git trước khi sửa; không hoàn nguyên công việc cũ.
+Tailscale vẫn hoãn. Kiểm tra Git trước khi sửa.
 ```

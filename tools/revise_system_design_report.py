@@ -48,7 +48,7 @@ def main():
         raise FileExistsError("Source snapshot already exists; preserve the prior audit")
     snapshot.write_text(original, encoding="utf-8")
     protected = [ROOT / "reports/BAO_CAO_GIAM_SAT_BUON_NGU_BO_SUNG_LY_THUYET.docx",
-                 ROOT / "BAO_CAO_DA2_HE_THONG_GIAM_SAT_TAI_XE.docx",
+                 ROOT / "Luu_tru/Bao_cao/Bao_cao_goc.docx",
                  Path(r"C:\Users\P1 Gen 5\Downloads\ung-dung-xu-ly-anh-iot-trong-giam-sat-tai-xe-tren-o-to.pdf"),
                  Path(r"C:\Users\P1 Gen 5\Downloads\ung-dung-xu-ly-anh-iot-trong-giam-sat-tai-xe-tren-o-to.docx")]
     protected_hashes = {str(p): digest(p) for p in protected if p.is_file()}
@@ -207,7 +207,7 @@ Video này đã được xem và dùng hiệu chỉnh một phần nên phép ph
     text = replace_once(text,
         "Hiệu chỉnh ngáp làm giảm nhận nhầm các ảnh cười trong tập giữ riêng và vẫn bảo toàn khả năng nhận biết ngáp ở phép đánh giá hiện có.",
         "Hiệu chỉnh ngáp giữ hiệu quả trên ảnh cười và bảo toàn ngáp ở tập ảnh cũ; video camera phát triển cải thiện từ 0/2 lên 2/2 đợt xác nhận. Kết quả video này đã tham gia hiệu chỉnh nên chưa phải nghiệm thu độc lập.")
-    text = text.rstrip() + "\n\n[30] Hồ sơ dự án, reports/YAWN_CAMERA_FIX.md; models/yawn_camera_refined/manifest.json; validation.json; evaluation.json; reports/yawn_camera_check/candidate.regression.json; yawn_onnx_parity.json; tools/refine_yawn_camera.py; tools/check_yawn_replay.py; tests/test_yawn_camera_classifier.py. Bản sửa ngáp và video camera phát triển ngày 07/10/2026.\n\n[31] Hồ sơ rà soát báo cáo, reports/reference_style/system_design_scope/scope_audit.json; software_tests.json. Đối chiếu phạm vi với driver_monitor/, cấu hình camera_pc.yaml và esp32_buzzer/esp32_buzzer.ino.\n"
+    text = text.rstrip() + "\n\n[30] Hồ sơ dự án, reports/YAWN_CAMERA_FIX.md; models/yawn_camera_refined/manifest.json; validation.json; evaluation.json; reports/yawn_camera_check/candidate.regression.json; yawn_onnx_parity.json; tools/refine_yawn_camera.py; tools/check_yawn_replay.py; tests/test_yawn_camera_classifier.py. Bản sửa ngáp và video camera phát triển ngày 07/10/2026.\n\n[31] Hồ sơ rà soát báo cáo, reports/reference_style/system_design_scope/scope_audit.json; software_tests.json. Đối chiếu phạm vi với driver_monitor/, cấu hình camera_pc.yaml và Luu_tru/esp32_buzzer/esp32_buzzer.ino.\n"
     forbidden = r"\b(?:GPS|SIM800L|GSM|GPRS|SMS|cvzone|FaceNet|AdaBoost|Haar(?:-like)?|EAR|MAR|MQTT|Firebase)\b|giọng nói|danh tính|website|bảng điều khiển từ xa"
     if re.search(forbidden, text, re.IGNORECASE):
         raise ValueError("Out-of-scope content remains: " + re.search(forbidden, text, re.IGNORECASE).group())

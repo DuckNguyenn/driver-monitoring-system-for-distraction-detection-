@@ -34,4 +34,4 @@ python -m unittest tests.test_dashboard_api tests.test_dashboard_history -v
 ```
 
 Đổi process/queue/preview cần thêm tests.test_dashboard_process và tests.test_dashboard_transport.
-API chi tiết và runbook: [DASHBOARD](../../DASHBOARD.md).
+API chi tiết và runbook: [DASHBOARD](../guides/DASHBOARD.md).

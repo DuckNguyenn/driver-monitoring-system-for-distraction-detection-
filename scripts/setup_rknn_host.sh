@@ -42,5 +42,5 @@ fi
 "$UV_BIN" pip install --python .venv-rknn/bin/python 'torch==2.4.0' --index-url https://download.pytorch.org/whl/cpu
 "$UV_BIN" pip install --python .venv-rknn/bin/python -r radxa_rock4d/rknn_conversion/requirements-host.txt
 "$UV_BIN" pip check --python .venv-rknn/bin/python
-"$UV_BIN" pip freeze --python .venv-rknn/bin/python > requirements-rknn-linux.lock.txt
+"$UV_BIN" pip freeze --python .venv-rknn/bin/python > requirements/rknn-linux.lock.txt
 .venv-rknn/bin/python -m driver_monitor convert --manifest models/manifest.json

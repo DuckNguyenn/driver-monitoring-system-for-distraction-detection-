@@ -25,7 +25,7 @@ Ngáp theo sự kiện cần nhãn thời gian, không suy ra event recall từ 
 
 ## Runbook chỉ mở khi làm cloud/data
 
-- [Kaggle/Colab và credential](../../CLOUD_TRAINING.md).
+- [Kaggle/Colab và credential](../guides/CLOUD_TRAINING.md).
 - [Thu yawn theo khoảng cách](../../data_collection/yawn_distance/README.md).
 - [Dữ liệu chung](../../data_collection/README.md).
 - [Nhánh kính RGB đang thiếu video](glasses.md).
@@ -40,3 +40,5 @@ python -m unittest tests.test_yawn_training_validation tests.test_yawn_distance_
 
 GPU job, dataset upload và kết quả chỉ ghi đã chạy khi có bằng chứng thật; ghi rõ những job lịch sử
 đã COMPLETE để chat mới không tiếp tục polling hoặc train CPU lại.
+
+L??t 06/12 c? [fine-tune v? test YawDD](../../reports/yawn_20261206/REPORT.md), candidate ri?ng; ch?a x?c nh?n c?i thi?n s? ki?n camera DA2.

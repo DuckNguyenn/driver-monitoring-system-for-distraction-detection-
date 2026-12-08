@@ -1,5 +1,13 @@
-# Triển khai Radxa ROCK 4D
+﻿# Triển khai Radxa ROCK 4D
 
+## Gói NPU ngày 07/12/2026
+
+- Gói mới là dist/DA2-npu-20261207.zip, profile configs/camera_radxa_npu_20261207.yaml.
+- Model mắt và ngáp của lượt 06/12 đã chuyển RKNN FP16 cho RK3576 bằng Toolkit2 2.3.2 trên Kaggle Linux.
+- Simulator khớp nhãn ONNX 16/16 mẫu mắt và 30/30 mẫu ngáp. Sai lệch xác suất lớn nhất lần lượt 0,00071233 và 0,00075073.
+- YuNet chạy CPU, hai classifier dùng NPU. Ngưỡng ngáp và nhắm mắt giữ theo profile đã chọn.
+- Radxa đang tắt. Chưa đo NPU hay camera thực tế. Hướng dẫn và bằng chứng ở [gói NPU](../../reports/npu_20261207/README.md).
+- Gói có tools/check_rknn_board.py để đối chiếu blob RKNN với ONNX và lưu thời gian classifier trên bo.
 ## Mốc thực tế
 
 Đọc [bằng chứng setup](../evidence/2026-10-15-radxa-setup.md) trước khi dùng kết quả từ runbook cũ.
@@ -33,7 +41,7 @@ Bộ ZIP cũ đã chuyển không tự nhận các docs/code mới trong worktre
 
 ## Thao tác
 
-[DEPLOY_RADXA](../../DEPLOY_RADXA.md) giữ hướng dẫn dài. Kiểm đúng camera/serial trước khi chạy
+[DEPLOY_RADXA](../guides/DEPLOY_RADXA.md) giữ hướng dẫn dài. Kiểm đúng camera/serial trước khi chạy
 systemd; template cũ mặc định RKNN và `/opt/driver-monitor`, không áp dụng trực tiếp cho bộ CPU ở `~/DA2`.
 `run --headless` qua SSH không mở cửa sổ; dùng serve để xem camera từ web/app.
 Chỉ bật một process sở hữu camera và xác minh cleanup/tắt còi trước khi chạy tự động.

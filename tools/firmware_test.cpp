@@ -30,7 +30,7 @@ const int HIGH = 1, LOW = 0, OUTPUT = 1;
 unsigned long millis() { return fakeMs; }
 void pinMode(int, int) {}
 void digitalWrite(int, int value) { pinHigh = value == HIGH; }
-#include "../esp32_buzzer/esp32_buzzer.ino"
+#include "../Luu_tru/esp32_buzzer/esp32_buzzer.ino"
 void command(const std::string& line) {
   for (char c : line + "\n") Serial.input.push_back(c);
   loop();

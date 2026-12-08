@@ -20,7 +20,7 @@ if b'rk3576' not in board:
 print('RK3576 detected')
 PY
 python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements-runtime.txt
+.venv/bin/python -m pip install -r requirements/runtime.txt
 if [[ "$BACKEND" == rknn ]]; then
   .venv/bin/python -m pip install rknn-toolkit-lite2==2.3.2
 else

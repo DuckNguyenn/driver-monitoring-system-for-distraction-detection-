@@ -63,7 +63,7 @@ if compiler.is_file():
     executable = ROOT / "reports/firmware_test.exe"
     build = subprocess.run([str(compiler), str(ROOT / "tools/firmware_test.cpp"), "-std=c++11", "-static-libgcc", "-static-libstdc++", "-o", str(executable)], capture_output=True, text=True)
     result = subprocess.run([str(executable)], capture_output=True, text=True) if build.returncode == 0 else build
-    report["firmware_host_simulator"] = {"passed": result.returncode == 0, "output": result.stdout.strip() or result.stderr.strip(), "sketch_sha256": sha256(ROOT / "esp32_buzzer/esp32_buzzer.ino")}
+    report["firmware_host_simulator"] = {"passed": result.returncode == 0, "output": result.stdout.strip() or result.stderr.strip(), "sketch_sha256": sha256(ROOT / "Luu_tru/esp32_buzzer/esp32_buzzer.ino")}
 else:
     report["firmware_host_simulator"] = {"passed": None, "note": "Host compiler unavailable; hardware validation remains separate."}
 report["local_evidence_complete"] = report["tests_skipped"] == 0 and video_passed is not None

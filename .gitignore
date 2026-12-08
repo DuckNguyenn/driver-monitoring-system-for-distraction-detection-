@@ -59,7 +59,12 @@ kaggle_upload/*
 tests/fixtures/*
 !tests/fixtures/README.md
 BAO_CAO_DA2_HE_THONG_GIAM_SAT_TAI_XE.docx
+BaocaoDA/Tham_khao/Bao_cao_goc.docx
 # These local review documents include personal camera images.
+BaocaoDA/DA2_demo.docx
+BaocaoDA/DA2_demo_hieu_chinh_chuong_1-4.docx
+BaocaoDA/DA2_demo_hinh_4-1_moi.docx
+BaocaoDA/Hinh_4-1_Dashboard_Radxa.jpg
 BaocaoDA/Chuong2_test.docx
 BaocaoDA/Chuong3_test.docx
 BaocaoDA/Chuong3_test.md
@@ -141,3 +146,30 @@ esp32_buzzer_idf/build/
 esp32_buzzer_idf/sdkconfig
 esp32_buzzer_idf/sdkconfig.old
 esp32_buzzer_idf/managed_components/
+
+# Archived local runs may contain personal media and machine-specific data.
+/Luu_tru/Cuc_bo/
+/Luu_tru/Bao_cao/Bao_cao_goc.docx
+
+# KiCad editor state and regenerated archives remain local.
+.history/
+*.kicad_prl
+*.lck
+*-backups/
+esp32_buzzer_idf/kicad/*.zip
+
+# Public aggregate evidence for the current yawn and NPU candidates.
+!reports/npu_20261207/
+reports/npu_20261207/*
+!reports/npu_20261207/README.md
+!reports/npu_20261207/conversion.json
+!reports/npu_20261207/simulator.json
+!reports/npu_20261207/status.json
+!reports/npu_20261207/bundle_verification.json
+!reports/yawn_20261206/
+reports/yawn_20261206/*
+!reports/yawn_20261206/REPORT.md
+!reports/yawn_20261206/training.json
+!reports/yawn_20261206/public_evaluation.json
+!reports/yawn_20261206/public_video_replay.json
+!reports/yawn_20261206/bundle_verification.json

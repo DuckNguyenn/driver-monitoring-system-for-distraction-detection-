@@ -31,5 +31,5 @@ npm.cmd run build:web
 
 Đổi layout/interaction kiểm thêm `npm.cmd run test:web` và xem giao diện trong browser.
 Ghi rõ mock/browser tại PC khác với iPhone thật hoặc mạng di động.
-Các benchmark cũ có ngày và điều kiện trong [DASHBOARD](../../DASHBOARD.md); đo lại trên Radxa
+Các benchmark cũ có ngày và điều kiện trong [DASHBOARD](../guides/DASHBOARD.md); đo lại trên Radxa
 trước khi tuyên bố đạt tốc độ hoặc p95 LAN/Internet.

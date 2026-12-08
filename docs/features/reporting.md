@@ -52,9 +52,9 @@ Chương 2 chỉ trình bày khái niệm, nguyên lý, cấu trúc và công th
 ## Chương 2 chỉnh lý ranh giới lý thuyết ngày 2026-10-25
 
 - Bản 24/10 và đánh giá trước còn lẫn thiết kế: BGR theo thư viện, hai bộ phân loại, trọng số dùng chung, luật trạng thái và hợp nhất cảnh báo. Không tiếp tục dùng bản đó làm chuẩn cơ sở lý thuyết.
-- [Bản chỉnh lý trước](../../BaocaoDA/CHUONG_2_CO_SO_LY_THUYET_CHINH_LY.docx): 12 trang, 7 mục lớn, 26 tiểu mục, 8 hình, 11 công thức native OMML, 27 nguồn tham khảo; bản hiện hành là Chuong2_test ở phần bàn giao dưới đây.
-- [Bố cục đã chỉnh lý](../../BaocaoDA/DE_MUC_CHUONG_2_DA_THONG_NHAT.md) đổi tên phần thời gian và công cụ để phản ánh nội dung nguyên lý, không mô tả triển khai.
-- [Ghi chú phân định chương](../../BaocaoDA/RANH_GIOI_CO_SO_LY_THUYET_VA_THIET_KE.md) ghi các nội dung cần dành cho Chương 3–5; chưa chèn vào những chương đó.
+- [Bản chỉnh lý trước](../../Luu_tru/Bao_cao/CHUONG_2_CO_SO_LY_THUYET_CHINH_LY.docx): 12 trang, 7 mục lớn, 26 tiểu mục, 8 hình, 11 công thức native OMML, 27 nguồn tham khảo; bản hiện hành là Chuong2_test ở phần bàn giao dưới đây.
+- [Bố cục đã chỉnh lý](../../BaocaoDA/De_cuong/DE_MUC_CHUONG_2_DA_THONG_NHAT.md) đổi tên phần thời gian và công cụ để phản ánh nội dung nguyên lý, không mô tả triển khai.
+- [Ghi chú phân định chương](../../BaocaoDA/De_cuong/RANH_GIOI_CO_SO_LY_THUYET_VA_THIET_KE.md) ghi các nội dung cần dành cho Chương 3–5; chưa chèn vào những chương đó.
 - RGB chỉ còn mô hình màu và biểu diễn ảnh. CNN, EMA, hysteresis, FSM và hình minh họa đều trình bày nguyên lý chung; không còn trạng thái, phân công hoặc luật riêng của DA2.
 - Giữ trống thông số camera rời: 2.6.2 cũ → 2.5.2 mới. Không có nội dung mobile hoặc kết quả thực nghiệm tự bổ sung.
 - Hai reviewer đã rà chéo lời văn theo ranh giới mới; nguồn chính thống đã kiểm tra. Word cập nhật field/xuất PDF, rasterizer documents tạo PNG; đã xem đủ 12 trang sau lần xuất cuối, gồm hình và công thức.
@@ -86,7 +86,7 @@ Các báo cáo/ảnh lớn mở theo trang/phần, không dump vào context củ
 ## Chương 3 tính toán thiết kế ngày 2026-10-25
 
 - `BaocaoDA/Chuong3_test.docx`: 14 trang, 8 mục lớn, 25 tiểu mục, 7 hình và 3 bảng; hai subagent đánh giá chéo và chọn bố cục B8.
-- [Đề mục đã đánh giá](../../BaocaoDA/DE_MUC_CHUONG_3_DA_DANH_GIA.md); nguồn hình SVG/PNG ở `report_assets/chapter3_design_20261025/`.
+- [Đề mục đã đánh giá](../../BaocaoDA/De_cuong/DE_MUC_CHUONG_3_DA_DANH_GIA.md); nguồn hình SVG/PNG ở `report_assets/chapter3_design_20261025/`.
 - Người dùng chốt ESP32-WROOM-32, nền ảnh sản phẩm trắng và đường nối không chồng. Đã cho phép dùng công cụ khác draw.io; bản cuối đặt tuyến nối cố định và xuất PNG khoảng 2250 px.
 - Dùng đúng ảnh mặt đã cho phép ở Chương 2, tạo ROI/đầu vào bằng code thật; ngáp dùng toàn mặt mở rộng, không Gaussian classifier. Tham số thiết kế theo profile near/medium.
 - Đã xem đủ 14 trang cuối bằng Word PDF + canonical rasterizer, giữ nguyên Chương 2, không ghép báo cáo đầy đủ và không sửa runtime/model/firmware. [Bằng chứng](../evidence/2026-10-25-chapter3-design.json).
@@ -102,5 +102,5 @@ Các báo cáo/ảnh lớn mở theo trang/phần, không dump vào context củ
 
 ## Đề mục Chương 4 ngày 2026-10-25
 
-- [Đề mục đề xuất](../../BaocaoDA/DE_MUC_CHUONG_4_DE_XUAT.md): 7 mục lớn, 23 tiểu mục về chuẩn bị, lắp ráp, dữ liệu/huấn luyện, phần mềm, web, triển khai Radxa và vận hành.
+- [Đề mục đề xuất](../../BaocaoDA/De_cuong/DE_MUC_CHUONG_4_DE_XUAT.md): 7 mục lớn, 23 tiểu mục về chuẩn bị, lắp ráp, dữ liệu/huấn luyện, phần mềm, web, triển khai Radxa và vận hành.
 - Chưa chốt đề mục hoặc chèn nội dung Word. Giữ ranh giới Chương 3 thiết kế, Chương 4 thi công, Chương 5 kết quả; không đưa PC/mobile/Tailscale hoặc khẳng định NPU/cabin đã hoàn tất.
